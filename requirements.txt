@@ -1,0 +1,8 @@
+python-dotenv>=1.0.0
+streamlit>=1.25.0
+streamlit-extras>=0.3.0
+PyPDF2>=3.0.0
+google-generativeai>=0.8.3
+pillow>=10.0.0
+
+
